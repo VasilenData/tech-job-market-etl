@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-11-28T15:38:26.426647+00:00",
-  "day": "2026-11-28",
+  "started_at": "2026-11-29T15:39:28.900769+00:00",
+  "day": "2026-11-29",
   "publication": "complete",
   "sources": {
     "arbeitnow": {
       "status": "loaded",
       "fetched": 900,
-      "valid": 898,
+      "valid": 899,
       "rejected": 0,
-      "inserted": 898,
+      "inserted": 899,
       "updated": 0
     },
     "remotive": {
@@ -20,5 +20,5 @@
       "updated": 0
     }
   },
-  "finished_at": "2026-11-28T15:38:28.676645+00:00"
+  "finished_at": "2026-11-29T15:39:33.263682+00:00"
 }
