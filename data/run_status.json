@@ -1,24 +1,24 @@
 {
-  "started_at": "2026-12-11T23:39:58.756484+00:00",
-  "day": "2026-12-11",
+  "started_at": "2026-12-12T22:21:03.599459+00:00",
+  "day": "2026-12-12",
   "publication": "complete",
   "sources": {
     "arbeitnow": {
       "status": "loaded",
       "fetched": 900,
-      "valid": 899,
+      "valid": 825,
       "rejected": 0,
-      "inserted": 899,
+      "inserted": 825,
       "updated": 0
     },
     "remotive": {
       "status": "loaded",
-      "fetched": 39,
-      "valid": 13,
+      "fetched": 36,
+      "valid": 12,
       "rejected": 0,
-      "inserted": 13,
+      "inserted": 12,
       "updated": 0
     }
   },
-  "finished_at": "2026-12-11T23:40:01.894500+00:00"
+  "finished_at": "2026-12-12T22:21:06.026357+00:00"
 }
