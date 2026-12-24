@@ -1,16 +1,16 @@
 skill,jobs
-SQL,10
-Python,10
-dbt,7
-Databricks,5
-Kubernetes,4
+Python,12
+SQL,11
+dbt,4
+Spark,4
+Azure,4
+Databricks,4
+Power BI,3
+Snowflake,3
+Airflow,3
 ETL,3
-Airflow,2
+GCP,3
+BigQuery,3
 AWS,2
-Kafka,2
 PostgreSQL,2
-Snowflake,2
-Spark,2
-Tableau,1
-Power BI,1
-Azure,1
+Terraform,1
