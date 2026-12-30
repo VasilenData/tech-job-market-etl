@@ -46,7 +46,7 @@ From 2026-10-29 through 2026-12-30, the history contains 61 observation days; th
 | Role family | First-day active_jobs | Last-day active_jobs | Min | Median | Max |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Data engineering | 7 | 11 | 4 | 14 | 27 |
-| Data science/ML | 56 | 68 | 41 | 68 | 171 |
+| Data science/ML | 56 | 70 | 41 | 68 | 171 |
 
 Each day's counts come from a bounded API sample (three Arbeitnow pages and three Remotive categories), not the whole job market, so these values describe the sample.
 
