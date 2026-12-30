@@ -40,6 +40,16 @@ flowchart LR
 ## First run (real output, 29 Oct 2026)
 875 postings loaded (864 Arbeitnow, 11 Remotive). Arbeitnow is a general European job board, so most postings are non-data roles: 723 other, 87 software, 47 data science/ML, 9 data analytics, 9 data engineering. Most-requested skills in the 9 data engineering roles: SQL (7), Python (4), ETL (3). This is a small sample from one day; the value grows as daily history accumulates in `data/history.csv`.
 
+## History so far
+From 2026-10-29 through 2026-12-30, the history contains 61 observation days; the missing calendar days are 2026-12-01 and 2026-12-14. As of 2026-12-30, the active-job counts were:
+
+| Role family | First-day active_jobs | Last-day active_jobs | Min | Median | Max |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Data engineering | 7 | 11 | 4 | 14 | 27 |
+| Data science/ML | 56 | 68 | 41 | 68 | 171 |
+
+Each day's counts come from a bounded API sample (three Arbeitnow pages and three Remotive categories), not the whole job market, so these values describe the sample.
+
 ## Run it
 ```bash
 git clone https://github.com/VasilenData/tech-job-market-etl.git
