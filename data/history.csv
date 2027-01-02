@@ -314,3 +314,8 @@ day,role_family,active_jobs,remote_jobs
 2027-01-01,data_science_ml,74,3
 2027-01-01,other,694,37
 2027-01-01,software,106,10
+2027-01-02,data_analytics,12,0
+2027-01-02,data_engineering,16,1
+2027-01-02,data_science_ml,69,2
+2027-01-02,other,701,43
+2027-01-02,software,91,7
